@@ -22,5 +22,10 @@
 - `Tejgaon as a Major Dengue Hotspot:` Tejgaon stands out with the highest number of reported dengue cases (24) among the top 10 affected areas. This highlights the need for targeted interventions in this specific location.
 - `High Number of NS1 Positive Cases:` The report indicates 519 NS1 positive cases out of 1000 total patients. This suggests a large proportion of active or recent dengue infections, which is a concerning indicator of ongoing transmission.
 - `IgM (Recent Infection):` The "Young" age group has the highest number of IgM positive cases, followed closely by the older-aged group, which is somewhat contrary to the overall case distribution.
-- `IgG (Past Infection/Immunity): The "Young" and "Middle-Aged" groups show the highest numbers of IgG positive cases. This is expected as these groups are more likely to have had past exposure.
+- `IgG (Past Infection/Immunity):` The "Young" and "Middle-Aged" groups show the highest numbers of IgG positive cases. This is expected as these groups are more likely to have had past exposure.
+[![HOMEPAGE.png](https://i.postimg.cc/gcsPdk1k/HOMEPAGE.png)](https://postimg.cc/V5JhW1Y3)
+[![Dengue1.png](https://i.postimg.cc/NMbPhLF6/Dengue1.png)](https://postimg.cc/JDDQZrb0)
+[![Statistical.png](https://i.postimg.cc/L6gvDxtk/Statistical.png)](https://postimg.cc/zV5nXSP3)
+[![Insights.png](https://i.postimg.cc/brD06vtR/Insights.png)](https://postimg.cc/H8m7nd3J)
+
 
